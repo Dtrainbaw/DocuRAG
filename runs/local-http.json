@@ -1,0 +1,79 @@
+{
+  "indexed": {
+    "source": "statistics.md",
+    "document_id": "516ddc0c4a36ec4a100773d973fd3a53e1a3c8764ac02ba53631575f75b66fb0",
+    "document_version": "a710d4fc4ff96b5fc48c9a7c4573330d7626199b0e0c3803e0d267c2171a200b",
+    "chunks": 24,
+    "duplicate": false
+  },
+  "documents": [
+    {
+      "source": "statistics.md",
+      "document_id": "516ddc0c4a36ec4a100773d973fd3a53e1a3c8764ac02ba53631575f75b66fb0",
+      "document_version": "a710d4fc4ff96b5fc48c9a7c4573330d7626199b0e0c3803e0d267c2171a200b",
+      "chunks": 24
+    }
+  ],
+  "search": {
+    "request_id": "07353d043a2a4ed4a2a02b4ab01245be",
+    "hits": [
+      {
+        "chunk_id": "97656bc226271c6998cf6b9be74634aaf5859643705fdf9f0f0e9156384c545d",
+        "source": "statistics.md",
+        "section": "median_low",
+        "title": "Python 3.12.14 · statistics",
+        "page_number": null,
+        "content": "## median_low\n\nReturn the low median of numeric data.\n\nWhen the number of data points is odd, the middle value is returned.\nWhen it is even, the smaller of the two middle values is returned.\n\n>>> median_low([1, 3, 5])\n3\n>>> median_low([1, 3, 5, 7])\n3",
+        "document_id": "516ddc0c4a36ec4a100773d973fd3a53e1a3c8764ac02ba53631575f75b66fb0",
+        "document_version": "a710d4fc4ff96b5fc48c9a7c4573330d7626199b0e0c3803e0d267c2171a200b",
+        "content_hash": "af7f6220451950baad9f7732f04ccb24abe8a127b9730a3e0edb64840d7a3b30",
+        "ranks": {
+          "dense": 1,
+          "sparse": 1
+        },
+        "fusion_rank": 1,
+        "rerank_score": 3.6494016647338867
+      },
+      {
+        "chunk_id": "fbe61eeb9ceccf533548a4f54b1280097b450cbf68297119de6eae820464e0b3",
+        "source": "statistics.md",
+        "section": "median",
+        "title": "Python 3.12.14 · statistics",
+        "page_number": null,
+        "content": "## median\n\nReturn the median (middle value) of numeric data.\n\nWhen the number of data points is odd, return the middle data point.\nWhen the number of data points is even, the median is interpolated by\ntaking the average of the two middle values:\n\n>>> median([1, 3, 5])\n3\n>>> median([1, 3, 5, 7])\n4.0",
+        "document_id": "516ddc0c4a36ec4a100773d973fd3a53e1a3c8764ac02ba53631575f75b66fb0",
+        "document_version": "a710d4fc4ff96b5fc48c9a7c4573330d7626199b0e0c3803e0d267c2171a200b",
+        "content_hash": "09f36da34e3f728c249746ea553f3d7a040fc26a957096fcd38ef1e3e4dc42a5",
+        "ranks": {
+          "dense": 3
+        },
+        "fusion_rank": 3,
+        "rerank_score": 0.8763343095779419
+      }
+    ]
+  },
+  "query": {
+    "request_id": "45ffe172c3af4bf5b44ae6b601d43fa3",
+    "status": "evidence_only",
+    "answer": "",
+    "citations": [
+      {
+        "chunk_id": "97656bc226271c6998cf6b9be74634aaf5859643705fdf9f0f0e9156384c545d",
+        "source": "statistics.md",
+        "section": "median_low",
+        "title": "Python 3.12.14 · statistics",
+        "page_number": null,
+        "content": "## median_low\n\nReturn the low median of numeric data.\n\nWhen the number of data points is odd, the middle value is returned.\nWhen it is even, the smaller of the two middle values is returned.\n\n>>> median_low([1, 3, 5])\n3\n>>> median_low([1, 3, 5, 7])\n3"
+      },
+      {
+        "chunk_id": "fbe61eeb9ceccf533548a4f54b1280097b450cbf68297119de6eae820464e0b3",
+        "source": "statistics.md",
+        "section": "median",
+        "title": "Python 3.12.14 · statistics",
+        "page_number": null,
+        "content": "## median\n\nReturn the median (middle value) of numeric data.\n\nWhen the number of data points is odd, return the middle data point.\nWhen the number of data points is even, the median is interpolated by\ntaking the average of the two middle values:\n\n>>> median([1, 3, 5])\n3\n>>> median([1, 3, 5, 7])\n4.0"
+      }
+    ]
+  },
+  "after_delete": []
+}

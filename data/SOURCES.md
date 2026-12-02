@@ -1,0 +1,1 @@
+语料取自本机 CPython 3.12.14 的 itertools、textwrap、statistics 公共 API docstring。冻结脚本使用 inspect.getdoc，仅添加模块和符号标题。上游项目 https://github.com/python/cpython ，源文件 Modules/itertoolsmodule.c、Lib/textwrap.py、Lib/statistics.py。版权与许可见 PYTHON-LICENSE.txt。questions.json 为本项目基于这些段落编写的中英问题与原文锚点，未进行外部双人标注。

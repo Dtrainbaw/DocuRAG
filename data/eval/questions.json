@@ -1,0 +1,454 @@
+[
+  {
+    "question_id": "q01",
+    "question": "pairwise 如何组织相邻元素？",
+    "category": "term",
+    "expected_answer": "输出重叠的相邻二元组。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "pairwise",
+        "quote": "overlapping pairs"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q02",
+    "question": "Which iterator repeats its entire input sequence indefinitely?",
+    "category": "semantic",
+    "expected_answer": "cycle",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "cycle",
+        "quote": "repeat the sequence indefinitely"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q03",
+    "question": "repeat 没传 times 会怎样？",
+    "category": "parameter",
+    "expected_answer": "无限重复。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "repeat",
+        "quote": "returns the object\nendlessly"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q04",
+    "question": "要按 selector 的真假保留元素，选 compress 还是 filterfalse？",
+    "category": "distractor",
+    "expected_answer": "compress",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "compress",
+        "quote": "corresponding to true selector elements"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q05",
+    "question": "如何从几个序列得到等价于嵌套循环的笛卡尔积？",
+    "category": "semantic",
+    "expected_answer": "product",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "product",
+        "quote": "Cartesian product of input iterables"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q06",
+    "question": "starmap accepts what kind of function arguments?",
+    "category": "term",
+    "expected_answer": "参数元组。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "starmap",
+        "quote": "an argument tuple"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q07",
+    "question": "count 的默认起点和步长是多少？",
+    "category": "parameter",
+    "expected_answer": "0 和 1。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "count",
+        "quote": "firstval=0, step=1"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q08",
+    "question": "I need independent cursors over one iterable. Which function returns them?",
+    "category": "semantic",
+    "expected_answer": "tee",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "tee",
+        "quote": "tuple of n independent iterators"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q09",
+    "question": "dropwhile 和 takewhile 在谓词首次失效后分别如何处理？",
+    "category": "multi",
+    "expected_answer": "前者返回余下元素，后者停止。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "dropwhile",
+        "quote": "Afterwards, return every element"
+      },
+      {
+        "source": "itertools.md",
+        "section": "takewhile",
+        "quote": "as long as the predicate evaluates to true"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q10",
+    "question": "groupby 的分组键需要相邻吗？",
+    "category": "term",
+    "expected_answer": "连续的键形成一组。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "groupby",
+        "quote": "consecutive keys and groups"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q11",
+    "question": "filterfalse(function=None) 保留哪些元素？",
+    "category": "parameter",
+    "expected_answer": "假值元素。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "filterfalse",
+        "quote": "return the items that are false"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q12",
+    "question": "Which combination generator permits the same input item to recur?",
+    "category": "distractor",
+    "expected_answer": "combinations_with_replacement",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "combinations_with_replacement",
+        "quote": "allowing individual elements to have successive repeats"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q13",
+    "question": "如何去除多行文本各行共有的前导空白？",
+    "category": "semantic",
+    "expected_answer": "dedent",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "textwrap.md",
+        "section": "dedent",
+        "quote": "Remove any common leading whitespace"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q14",
+    "question": "indent 有 predicate 时哪些行获得前缀？",
+    "category": "parameter",
+    "expected_answer": "谓词为真的行。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "textwrap.md",
+        "section": "indent",
+        "quote": "predicate(line)' is True"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q15",
+    "question": "wrap 和 fill 的返回类型有什么区别？",
+    "category": "multi",
+    "expected_answer": "wrap 返回列表，fill 返回字符串。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "textwrap.md",
+        "section": "wrap",
+        "quote": "returning a list of wrapped lines"
+      },
+      {
+        "source": "textwrap.md",
+        "section": "fill",
+        "quote": "returning a new string"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q16",
+    "question": "shorten 截短文本前怎么处理空白？",
+    "category": "term",
+    "expected_answer": "折叠空白。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "textwrap.md",
+        "section": "shorten",
+        "quote": "whitespace collapsed"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q17",
+    "question": "How do I split a paragraph into a list constrained by line width?",
+    "category": "semantic",
+    "expected_answer": "wrap",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "textwrap.md",
+        "section": "wrap",
+        "quote": "returning a list of wrapped lines"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q18",
+    "question": "Which mean always converts inputs to float?",
+    "category": "distractor",
+    "expected_answer": "fmean",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "fmean",
+        "quote": "Convert data to floats and compute the arithmetic mean"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q19",
+    "question": "geometric_mean 对含零的数据抛什么异常？",
+    "category": "parameter",
+    "expected_answer": "StatisticsError",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "geometric_mean",
+        "quote": "Raises a StatisticsError if the input dataset is empty,\nif it contains a zero"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q20",
+    "question": "Which average is suitable for rates such as speeds?",
+    "category": "semantic",
+    "expected_answer": "harmonic_mean",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "harmonic_mean",
+        "quote": "averaging ratios or\nrates"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q21",
+    "question": "Even sample size: how do median_low and median_high choose between the central observations?",
+    "category": "multi",
+    "expected_answer": "分别选择较小值和较大值。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "median_low",
+        "quote": "smaller of the two middle values"
+      },
+      {
+        "source": "statistics.md",
+        "section": "median_high",
+        "quote": "larger of the two middle values"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q22",
+    "question": "quantiles 的 n 默认是多少？",
+    "category": "parameter",
+    "expected_answer": "4",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "quantiles",
+        "quote": "4 for quartiles (the default)"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q23",
+    "question": "pstdev 是哪个量的平方根？",
+    "category": "term",
+    "expected_answer": "总体方差。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "pstdev",
+        "quote": "square root of the population variance"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q24",
+    "question": "variance 至少需要几个值？",
+    "category": "parameter",
+    "expected_answer": "两个。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "variance",
+        "quote": "at least two\nvalues"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q25",
+    "question": "When several values tie, which API returns a list of modes?",
+    "category": "distractor",
+    "expected_answer": "multimode",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "multimode",
+        "quote": "more than one result if there are multiple modes"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q26",
+    "question": "样本方差和总体方差可分别通过哪个参数提供预计算均值？",
+    "category": "multi",
+    "expected_answer": "xbar 与 mu。",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "statistics.md",
+        "section": "variance",
+        "quote": "optional argument xbar"
+      },
+      {
+        "source": "statistics.md",
+        "section": "pvariance",
+        "quote": "optional argument mu"
+      }
+    ],
+    "split": "dev"
+  },
+  {
+    "question_id": "q27",
+    "question": "How can I produce a running total?",
+    "category": "semantic",
+    "expected_answer": "accumulate",
+    "answerable": true,
+    "relevant_evidence": [
+      {
+        "source": "itertools.md",
+        "section": "accumulate",
+        "quote": "series of accumulated sums"
+      }
+    ],
+    "split": "holdout"
+  },
+  {
+    "question_id": "q28",
+    "question": "pairwise 的 SIMD 加速倍数是多少？",
+    "category": "absent",
+    "expected_answer": "资料未给出。",
+    "answerable": false,
+    "relevant_evidence": [],
+    "split": "dev"
+  },
+  {
+    "question_id": "q29",
+    "question": "哪个 HTTP 端点提供在线分位数服务？",
+    "category": "absent",
+    "expected_answer": "资料未给出。",
+    "answerable": false,
+    "relevant_evidence": [],
+    "split": "dev"
+  },
+  {
+    "question_id": "q30",
+    "question": "textwrap 的 GPU 显存需求是多少？",
+    "category": "absent",
+    "expected_answer": "资料未给出。",
+    "answerable": false,
+    "relevant_evidence": [],
+    "split": "holdout"
+  }
+]

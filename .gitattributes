@@ -1,0 +1,3 @@
+# Benchmark hashes cover exact bytes across Windows and Linux checkouts.
+data/documents/** -text
+data/eval/** -text

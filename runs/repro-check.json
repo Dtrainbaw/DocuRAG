@@ -1,0 +1,17 @@
+{
+  "compared": 150,
+  "identical": 150,
+  "fields": [
+    "id",
+    "strategy",
+    "mode",
+    "final",
+    "packed",
+    "r5",
+    "r10",
+    "rr",
+    "packed_recall"
+  ],
+  "first": "runs/frozen-01",
+  "repeat": "state/repro-01"
+}

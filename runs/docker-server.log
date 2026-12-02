@@ -1,0 +1,13 @@
+INFO:     172.17.0.1:33842 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "POST /documents HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "GET /documents HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "POST /search HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "POST /query HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33842 - "DELETE /documents/516ddc0c4a36ec4a100773d973fd3a53e1a3c8764ac02ba53631575f75b66fb0 HTTP/1.1" 204 No Content
+INFO:     172.17.0.1:33842 - "GET /documents HTTP/1.1" 200 OK
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

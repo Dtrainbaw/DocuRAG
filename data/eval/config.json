@@ -1,0 +1,19 @@
+{
+  "size": 420,
+  "overlap": 50,
+  "pool": 16,
+  "k": 10,
+  "rrf_constant": 60,
+  "budget": 4000,
+  "comparisons": {
+    "fixed": [
+      "hybrid"
+    ],
+    "section": [
+      "dense",
+      "sparse",
+      "hybrid",
+      "rerank"
+    ]
+  }
+}

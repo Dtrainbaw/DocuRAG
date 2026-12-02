@@ -1,0 +1,199 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 348B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/docurag-base:3.12.16
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 86B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 64.10kB 0.0s done
+#4 DONE 0.2s
+
+#5 [1/5] FROM docker.io/library/docurag-base:3.12.16@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#5 resolve docker.io/library/docurag-base:3.12.16@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b 0.1s done
+#5 DONE 0.4s
+
+#6 [2/5] WORKDIR /srv
+#6 DONE 0.1s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.1s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --create-home rag && mkdir state && chown rag state
+#8 3.087 Collecting fastapi==0.165.0 (from -r requirements.txt (line 1))
+#8 3.363   Downloading fastapi-0.165.0-py3-none-any.whl.metadata (27 kB)
+#8 3.749 Collecting pydantic==2.14.4 (from -r requirements.txt (line 2))
+#8 3.856   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#8 4.159 Collecting uvicorn==0.55.0 (from -r requirements.txt (line 3))
+#8 4.269   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#8 4.583 Collecting pytest==9.2.0 (from -r requirements.txt (line 4))
+#8 4.698   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+#8 4.943 Collecting httpx==0.29.0 (from -r requirements.txt (line 5))
+#8 5.067   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+#8 5.306 Collecting python-multipart==0.0.34 (from -r requirements.txt (line 6))
+#8 5.440   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+#8 5.874 Collecting PyMuPDF==1.26.7 (from -r requirements.txt (line 7))
+#8 5.986   Downloading pymupdf-1.26.7-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (3.4 kB)
+#8 6.215 Collecting rank-bm25==0.2.2 (from -r requirements.txt (line 8))
+#8 6.316   Downloading rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+#8 6.835 Collecting numpy==2.5.5 (from -r requirements.txt (line 9))
+#8 6.939   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#8 7.185 Collecting qdrant-client==1.20.0 (from -r requirements.txt (line 10))
+#8 7.295   Downloading qdrant_client-1.20.0-py3-none-any.whl.metadata (11 kB)
+#8 7.608 Collecting onnxruntime==1.32.0 (from -r requirements.txt (line 11))
+#8 7.712   Downloading onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (5.8 kB)
+#8 8.084 Collecting tokenizers==0.23.3 (from -r requirements.txt (line 12))
+#8 17.23   Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+#8 8.449 Collecting starlette>=1.6.0 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 8.551   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#8 8.790 Collecting anyio>=4.1.0 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 8.898   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#8 9.155 Collecting typing-extensions>=4.8.0 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 9.261   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 9.484 Collecting typing-inspection>=0.4.2 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 9.596   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#8 9.821 Collecting annotated-doc>=0.0.2 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 9.929   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#8 19.30 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.165.0->-r requirements.txt (line 1))
+#8 19.42   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#8 10.60 Collecting annotated-types>=0.6.0 (from pydantic==2.14.4->-r requirements.txt (line 2))
+#8 10.71   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 11.88 Collecting pydantic-core==2.50.5 (from pydantic==2.14.4->-r requirements.txt (line 2))
+#8 11.99   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#8 12.25 Collecting click>=7.0 (from uvicorn==0.55.0->-r requirements.txt (line 3))
+#8 12.37   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 12.60 Collecting h11>=0.8 (from uvicorn==0.55.0->-r requirements.txt (line 3))
+#8 12.70   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 12.93 Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 4))
+#8 13.03   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#8 22.32 Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 4))
+#8 22.44   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#8 13.60 Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 4))
+#8 13.71   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#8 13.95 Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 4))
+#8 14.05   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#8 14.30 Collecting certifi (from httpx==0.29.0->-r requirements.txt (line 5))
+#8 14.41   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#8 14.65 Collecting httpcore==1.* (from httpx==0.29.0->-r requirements.txt (line 5))
+#8 14.76   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#8 15.01 Collecting idna (from httpx==0.29.0->-r requirements.txt (line 5))
+#8 15.12   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#8 15.92 Collecting grpcio>=1.41.0 (from qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 16.04   Downloading grpcio-1.85.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.8 kB)
+#8 16.28 Collecting portalocker<5.0,>=2.7.0 (from qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 16.38   Downloading portalocker-4.4.2-py3-none-any.whl.metadata (10 kB)
+#8 16.87 Collecting protobuf>=3.20.0 (from qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 16.99   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#8 17.25 Collecting urllib3<3,>=1.26.14 (from qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 17.37   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#8 17.60 Collecting flatbuffers (from onnxruntime==1.32.0->-r requirements.txt (line 11))
+#8 17.71   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+#8 18.01 Collecting huggingface-hub<3.0,>=0.16.4 (from tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 27.19   Downloading huggingface_hub-2.5.0-py3-none-any.whl.metadata (16 kB)
+#8 27.46 Collecting h2<5,>=3 (from httpx[http2]>=0.20.0->qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 18.51   Downloading h2-4.4.1-py3-none-any.whl.metadata (3.8 kB)
+#8 18.74 Collecting filelock>=3.10.0 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 18.84   Downloading filelock-4.3.2-py3-none-any.whl.metadata (2.3 kB)
+#8 19.09 Collecting fsspec>=2023.5.0 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 19.20   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#8 19.52 Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 19.64   Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+#8 19.88 Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 19.98   Downloading httpx2-2.16.2-py3-none-any.whl.metadata (10.0 kB)
+#8 20.26 Collecting pyyaml>=5.1 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 20.38   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#8 20.68 Collecting tqdm>=4.42.1 (from huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 20.80   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#8 21.11 Collecting hyperframe<7,>=6.1 (from h2<5,>=3->httpx[http2]>=0.20.0->qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 21.23   Downloading hyperframe-6.1.0-py3-none-any.whl.metadata (4.3 kB)
+#8 21.45 Collecting hpack<5,>=4.2 (from h2<5,>=3->httpx[http2]>=0.20.0->qdrant-client==1.20.0->-r requirements.txt (line 10))
+#8 21.55   Downloading hpack-4.2.0-py3-none-any.whl.metadata (3.3 kB)
+#8 21.80 Collecting httpcore2==2.16.2 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 21.90   Downloading httpcore2-2.16.2-py3-none-any.whl.metadata (28 kB)
+#8 22.14 Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=0.16.4->tokenizers==0.23.3->-r requirements.txt (line 12))
+#8 22.25   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+#8 22.38 Downloading fastapi-0.165.0-py3-none-any.whl (159 kB)
+#8 22.56 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#8 22.83 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#8 22.95 Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+#8 23.12 Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+#8 32.32 Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+#8 32.44 Downloading pymupdf-1.26.7-cp310-abi3-manylinux_2_28_x86_64.whl (24.1 MB)
+#8 24.50    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.1/24.1 MB 22.1 MB/s eta 0:00:00
+#8 24.60 Downloading rank_bm25-0.2.2-py3-none-any.whl (8.6 kB)
+#8 24.70 Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+#8 25.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 21.9 MB/s eta 0:00:00
+#8 25.60 Downloading qdrant_client-1.20.0-py3-none-any.whl (471 kB)
+#8 25.79 Downloading onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl (27.8 MB)
+#8 26.99    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 27.8/27.8 MB 23.7 MB/s eta 0:00:00
+#8 27.10 Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+#8 27.24    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 24.8 MB/s eta 0:00:00
+#8 27.34 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#8 27.45 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#8 27.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 22.2 MB/s eta 0:00:00
+#8 27.66 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#8 27.75 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 27.86 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#8 27.98 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 28.10 Downloading grpcio-1.85.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
+#8 28.44    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 23.4 MB/s eta 0:00:00
+#8 28.55 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 28.66 Downloading huggingface_hub-2.5.0-py3-none-any.whl (863 kB)
+#8 28.75    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 863.6/863.6 kB 10.1 MB/s eta 0:00:00
+#8 28.87 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#8 28.98 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#8 29.10 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#8 29.22 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#8 29.34 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#8 29.46 Downloading portalocker-4.4.2-py3-none-any.whl (129 kB)
+#8 29.58 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#8 29.72 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#8 29.79    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 17.6 MB/s eta 0:00:00
+#8 29.91 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#8 30.02 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 30.14 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#8 30.24 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#8 30.37 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#8 30.49 Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+#8 30.59 Downloading filelock-4.3.2-py3-none-any.whl (244 kB)
+#8 30.74 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#8 30.88 Downloading h2-4.4.1-py3-none-any.whl (62 kB)
+#8 31.00 Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+#8 31.19    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 22.5 MB/s eta 0:00:00
+#8 31.29 Downloading httpx2-2.16.2-py3-none-any.whl (97 kB)
+#8 31.42 Downloading httpcore2-2.16.2-py3-none-any.whl (85 kB)
+#8 31.53 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#8 31.60    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 22.4 MB/s eta 0:00:00
+#8 31.70 Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+#8 31.83 Downloading hpack-4.2.0-py3-none-any.whl (34 kB)
+#8 31.94 Downloading hyperframe-6.1.0-py3-none-any.whl (13 kB)
+#8 32.06 Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+#8 32.29 Installing collected packages: flatbuffers, urllib3, typing-extensions, truststore, tqdm, pyyaml, python-multipart, PyMuPDF, pygments, protobuf, portalocker, pluggy, packaging, numpy, iniconfig, idna, hyperframe, hpack, hf-xet, h11, fsspec, filelock, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, rank-bm25, pytest, pydantic-core, opentelemetry-api, onnxruntime, httpcore2, httpcore, h2, grpcio, anyio, starlette, pydantic, httpx2, httpx, huggingface-hub, fastapi, tokenizers, qdrant-client
+#8 52.41 Successfully installed PyMuPDF-1.26.7 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.165.0 filelock-4.3.2 flatbuffers-25.12.19 fsspec-2026.9.0 grpcio-1.85.4 h11-0.16.0 h2-4.4.1 hf-xet-1.8.0 hpack-4.2.0 httpcore-1.0.9 httpcore2-2.16.2 httpx-0.29.0 httpx2-2.16.2 huggingface-hub-2.5.0 hyperframe-6.1.0 idna-3.20 iniconfig-2.3.1 numpy-2.5.5 onnxruntime-1.32.0 opentelemetry-api-1.45.2 packaging-26.4 pluggy-1.7.0 portalocker-4.4.2 protobuf-7.36.2 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pytest-9.2.0 python-multipart-0.0.34 pyyaml-6.0.4 qdrant-client-1.20.0 rank-bm25-0.2.2 starlette-1.10.0 tokenizers-0.23.3 tqdm-4.70.1 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 urllib3-2.8.0 uvicorn-0.55.0
+#8 52.42 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 43.98 
+#8 43.98 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 43.98 [notice] To update, run: pip install --upgrade pip
+#8 DONE 44.9s
+
+#9 [5/5] COPY app app
+#9 DONE 0.2s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 22.2s done
+#10 exporting manifest sha256:b59c185b8fd23ede22aa01dfd32800f1cf12e813e833fb3066163225e7fc8bab 0.0s done
+#10 exporting config sha256:18ede3845576d6e663a0b6d008ddfb21768aeeaa04d966e0cfb6885f1be295d4 0.0s done
+#10 exporting attestation manifest sha256:b665f003bdccc25fbf02983a941d93209a26df7b925398a43c2d86e3ca2f6e5b
+#10 exporting attestation manifest sha256:b665f003bdccc25fbf02983a941d93209a26df7b925398a43c2d86e3ca2f6e5b 0.1s done
+#10 exporting manifest list sha256:8e92265454120a2556c5ccd4ef47b107c8866d29cb374ab374d5b6b5c21570fe 0.0s done
+#10 naming to docker.io/library/docurag:local done
+#10 unpacking to docker.io/library/docurag:local
+#10 unpacking to docker.io/library/docurag:local done
+#10 DONE 17.4s
